@@ -53,6 +53,92 @@ radial-gradient(circle at 15% 45%,#0a252755 0,transparent 24%),var(--bg)}
   .mobile-contact .mcall{background:#102529;border:1px solid #2d5558}.mobile-contact .mwa{background:var(--lime);color:#031011}
 }
 
+
+/* Mobile full-screen rebuild */
+html,body{max-width:100%;overflow-x:hidden}
+img,svg{max-width:100%}
+@media(max-width:650px){
+  html,body{width:100%;max-width:100%;overflow-x:hidden}
+  body{margin:0;padding-bottom:78px}
+  .wrap{width:100%;max-width:100%;margin:0;padding:0 14px;overflow:hidden}
+  .nav{width:100%;min-width:0;min-height:68px;gap:8px;padding:0;border-bottom-color:#17383b}
+  .brand-lockup{min-width:0;max-width:62%;gap:6px}
+  .brand-lockup .brand-logo{width:35px;height:35px}
+  .brand-lockup span{font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .nav-cta{flex:0 0 auto;padding:7px 11px;font-size:11px;white-space:nowrap}
+  .nav-links{display:none}
+
+  .hero{display:flex;flex-direction:column;width:100%;max-width:100%;gap:28px;padding:26px 0 36px;overflow:hidden}
+  .hero>div:first-child{order:2;width:100%;max-width:100%;text-align:center}
+  .hero:before{width:300px;height:300px;left:50%;top:20px;transform:translateX(-50%);filter:blur(55px)}
+  .brand-card{order:1;width:100%;max-width:100%;margin:0;padding:18px 0 8px;transform:none!important;background:none!important;border:0!important;box-shadow:none!important;display:flex;justify-content:center;align-items:center;overflow:visible}
+  .brand-card:before,.brand-card .feature-top,.brand-card .feature-bottom,.brand-card .sticker{display:none!important}
+  .brand-card img{display:block;width:min(78vw,310px)!important;height:auto!important;aspect-ratio:1/1;object-fit:contain;border-radius:50%;padding:8px!important;margin:0 auto;background:radial-gradient(circle at 50% 42%,#173f42 0,#081517 60%,#020607 100%)!important;border:2px solid #3ef0ea;box-shadow:0 0 0 7px #0b1719,0 0 0 9px #1b7778,0 22px 55px #000b,0 0 48px #21e5df55!important;filter:none!important}
+
+  .eyebrow{width:100%;justify-content:center;text-align:center;font-size:9px;letter-spacing:1.1px;gap:8px;white-space:normal}
+  .eyebrow:before{width:20px}
+  h1{width:100%;max-width:100%;font-size:clamp(31px,9.4vw,40px);line-height:1.48;letter-spacing:-.6px;margin:13px 0 12px;overflow-wrap:anywhere}
+  .intro{width:100%;max-width:100%;font-size:14px;line-height:1.95;margin:0 auto 20px;padding:0 2px}
+  .actions{width:100%;display:grid;grid-template-columns:1fr;gap:9px}
+  .actions .btn{width:100%;max-width:100%;min-height:48px;padding:11px 14px;font-size:13px;gap:10px}
+
+  .strip{width:100%;max-width:100%;margin:0;padding:14px 4px;display:grid;grid-template-columns:1fr 1fr;gap:9px 8px;text-align:center;overflow:hidden}
+  .strip .star{display:none}
+  .strip b{min-width:0;font-size:11px;padding:8px 6px;border:1px solid #1d4548;border-radius:12px;background:#0a1719}
+
+  .work{width:100%;max-width:100%;padding:44px 0 34px;overflow:hidden}
+  .section-head{display:block;width:100%;margin-bottom:23px;text-align:center}
+  .section-head h2{font-size:26px;line-height:1.5;margin:5px 0 3px}
+  .section-head p{max-width:100%;font-size:12px;margin:auto}
+  .section-head .kicker{text-align:center;font-size:10px}
+  .section-head .count{margin:12px auto 0;width:42px;height:42px}
+  .grid{width:100%;max-width:100%;display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+  .project{display:block;width:100%;max-width:100%;min-width:0;overflow:hidden}
+  .visual{width:100%;max-width:100%;height:auto;aspect-ratio:16/10;border-radius:18px;overflow:hidden}
+  .visual img{width:100%;max-width:100%}
+  .visual.logo img{width:min(42vw,150px);height:min(42vw,150px)}
+  .card-top{top:11px;left:11px;right:11px;gap:6px}
+  .card-num,.tag{font-size:10px;padding:5px 9px;white-space:nowrap}
+  .project-foot{width:100%;max-width:100%;gap:10px;margin-top:12px}
+  .project-foot>div{min-width:0}
+  .project h3{font-size:19px;line-height:1.35;overflow-wrap:anywhere}
+  .project p{font-size:12px;line-height:1.75}
+  .visit{width:39px;height:39px;font-size:20px}
+  .wedding .monogram{font-size:58px}
+  .wedding .names{font-size:18px}
+  .wedding .wdate{font-size:10px;letter-spacing:2px}
+  .restaurant .menuname{font-size:clamp(38px,12vw,52px)}
+  .restaurant .menu-label{font-size:14px}
+  .restaurant .mini-label{font-size:9px;letter-spacing:1.5px;text-align:center;padding:0 12px}
+
+  .contact{width:100%;max-width:100%;margin:10px 0 24px;padding:22px 15px;border-radius:18px;overflow:hidden}
+  .contact-top{width:100%;gap:15px;align-items:stretch;text-align:center}
+  .contact h2{font-size:27px;line-height:1.55;margin:6px 0 9px}
+  .contact p{font-size:13px;line-height:1.8}
+  .phone-big{width:100%;max-width:100%;white-space:normal;font-size:21px;text-align:center;overflow-wrap:anywhere}
+  .contacts{width:100%;max-width:100%;grid-template-columns:1fr 1fr;gap:8px;margin-top:20px}
+  .contact-link{min-width:0;min-height:48px;padding:10px 5px;font-size:12px;gap:6px;overflow:hidden}
+  .contact-link svg{width:19px;height:19px;flex:0 0 auto}
+
+  footer{width:100%;max-width:100%;display:flex;justify-content:center;text-align:center;gap:8px;padding:18px 0 22px;overflow:hidden}
+  footer .brand-lockup{max-width:100%}
+  footer .brand-lockup span{font-size:16px}
+  footer .copyright{width:100%;font-size:10px;line-height:1.6}
+  footer .top-link{display:none}
+
+  .mobile-contact{left:8px;right:8px;width:auto;max-width:calc(100% - 16px);grid-template-columns:1fr 1fr;gap:7px;padding:7px;border-radius:16px}
+  .mobile-contact a{min-width:0;min-height:47px;font-size:12px;padding:0 6px;white-space:nowrap}
+}
+@media(max-width:360px){
+  .wrap{padding:0 10px}
+  .nav-cta{padding:6px 9px;font-size:10px}
+  .brand-lockup span{font-size:14px}
+  .brand-card img{width:min(76vw,270px)!important}
+  h1{font-size:29px}
+  .contacts{grid-template-columns:1fr}
+  .mobile-contact{left:6px;right:6px;max-width:calc(100% - 12px)}
+}
+
 </style></head>
 <body id="top"><a class="skip" href="#work">بڕۆ بۆ نموونەکارەکان</a>
 <div class="wrap"><header class="nav"><a class="brand brand-lockup latin" href="#top" aria-label="Linkora Studio"><img class="brand-logo" src="./linkora-logo.svg" alt="" width="52" height="52"><span>Linkora <b>Studio</b></span></a><nav class="nav-links" aria-label="سەرەکی"><a href="#work">نموونەکارەکان</a><a href="#contact">پەیوەندی</a></nav><a class="nav-cta" href="https://wa.me/9647731663058" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></header>
