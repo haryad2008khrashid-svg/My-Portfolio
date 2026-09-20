@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" role="img" aria-labelledby="t d">
+<title id="t">Linkora Studio</title><desc id="d">Linkora Studio teal and silver logo</desc>
+<defs>
+  <radialGradient id="bg" cx="50%" cy="38%" r="70%"><stop offset="0" stop-color="#14292b"/><stop offset=".58" stop-color="#071113"/><stop offset="1" stop-color="#020607"/></radialGradient>
+  <linearGradient id="metal" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#ffffff"/><stop offset=".25" stop-color="#9da7aa"/><stop offset=".48" stop-color="#f5f5f5"/><stop offset=".74" stop-color="#626b6e"/><stop offset="1" stop-color="#e8eeee"/></linearGradient>
+  <linearGradient id="teal" x1="0" x2="1"><stop stop-color="#17fff0"/><stop offset=".5" stop-color="#00bfc1"/><stop offset="1" stop-color="#04727a"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="shadow"><feDropShadow dx="0" dy="15" stdDeviation="12" flood-color="#000" flood-opacity=".6"/></filter>
+</defs>
+<circle cx="360" cy="360" r="330" fill="url(#bg)" stroke="#1fe2dc" stroke-width="5"/>
+<circle cx="360" cy="360" r="312" fill="none" stroke="#b9c3c5" stroke-opacity=".48" stroke-width="2"/>
+<path d="M265 153 C321 120 405 125 454 162 C398 168 366 205 344 247 L277 399 C257 446 291 476 350 441 L438 389" fill="none" stroke="url(#metal)" stroke-width="56" stroke-linecap="round" stroke-linejoin="round" filter="url(#shadow)"/>
+<path d="M330 332 C355 303 401 300 429 325 L463 356 C493 383 490 426 459 450 C432 470 397 466 374 445" fill="none" stroke="url(#teal)" stroke-width="31" stroke-linecap="round"/>
+<path d="M390 389 C364 417 320 417 292 393 L259 364 C229 337 232 294 263 270 C290 249 326 254 349 275" fill="none" stroke="url(#metal)" stroke-width="31" stroke-linecap="round"/>
+<g filter="url(#glow)" fill="#26fff1"><path d="M508 183l9 24 24 9-24 9-9 24-9-24-24-9 24-9z"/><circle cx="468" cy="258" r="7"/></g>
+<text x="360" y="535" text-anchor="middle" fill="url(#metal)" font-family="Georgia,serif" font-size="70" letter-spacing="12">LINKORA</text>
+<line x1="170" y1="576" x2="270" y2="576" stroke="#1fe2dc" stroke-width="3"/>
+<line x1="450" y1="576" x2="550" y2="576" stroke="#1fe2dc" stroke-width="3"/>
+<text x="360" y="590" text-anchor="middle" fill="#36eee6" font-family="Arial,sans-serif" font-size="26" letter-spacing="14">STUDIO</text>
+<text x="360" y="636" text-anchor="middle" fill="#93a7aa" font-family="Arial,sans-serif" font-size="14" letter-spacing="5">SMART LINKS • MODERN WEBSITES • DIGITAL DESIGN</text>
+</svg>
